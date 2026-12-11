@@ -91,7 +91,8 @@
   function renderYearTabs() {
     const tabs = $("#year-tabs");
     const items = (state.data.years || []).map((y) => ({ id: y.id, label: y.label }));
-    items.push({ id: ALL_YEARS, label: "כל השנים" });
+    // לשונית "כל השנים" מוצגת רק כשיש יותר משנה אחת
+    if (items.length > 1) items.push({ id: ALL_YEARS, label: "כל השנים" });
     tabs.innerHTML = items.map((it) => {
       const selected = it.id === state.year;
       return `<button type="button" class="tab" role="tab" data-year="${escapeHtml(it.id)}" aria-selected="${selected}" tabindex="${selected ? 0 : -1}">${escapeHtml(bidiFix(it.label))}</button>`;
@@ -299,6 +300,9 @@
     }
     const years = state.data.years || [];
     state.year = years.length ? years[0].id : ALL_YEARS; // השנה הראשונה בקובץ פעילה כברירת מחדל
+    if (state.year === ALL_YEARS || !years.some((y) => y.id === state.year)) {
+      state.year = years.length ? years[0].id : ALL_YEARS;
+    }
     renderChrome();
     bindEvents();
     renderAll();
