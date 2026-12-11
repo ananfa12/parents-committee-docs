@@ -1,0 +1,52 @@
+{
+  "site": {
+    "title": "ועד ההורים היישובי – דאלית אל-כרמל",
+    "tagline": "ארכיון התיעוד: פרוטוקולים, נהלים וחוזרי מנכ״ל",
+    "driveRootUrl": "https://drive.google.com/drive/folders/1W94Y7Sni_J_sBt-cxapOihi7MLBjgL-B",
+    "contactNote": "לשאלות או בקשות לגבי המסמכים, ניתן לפנות לחברי ועד ההורים היישובי."
+  },
+
+  "categories": [
+    { "id": "protocols",  "name": "פרוטוקולים",  "description": "פרוטוקולים של ישיבות ועד ההורים היישובי", "icon": "📝" },
+    { "id": "procedures", "name": "נהלים",        "description": "נהלי עבודה ותקנון הוועד",                 "icon": "📋" },
+    { "id": "circulars",  "name": "חוזרי מנכ״ל",  "description": "חוזרי מנכ״ל של משרד החינוך",              "icon": "📢" }
+  ],
+
+  "years": [
+    {
+      "id": "5787",
+      "label": "תשפ״ז (2026–2027)",
+      "shortLabel": "תשפ״ז",
+      "folderUrl": "https://drive.google.com/drive/folders/1t-R3L_4_BpUsnXNEmPJzza6HDt8Ui3oE",
+      "folders": {
+        "protocols":  "https://drive.google.com/drive/folders/1swYmcLdbaaGkX_tQMujstM8tvMqqaHn3",
+        "procedures": "https://drive.google.com/drive/folders/1TVEWlpKtbnwX2tMHTSnwACw6hOBEpS_H",
+        "circulars":  "https://drive.google.com/drive/folders/1gdKlQXA5YFB9_NE5n4tctLna2dUmEcgy"
+      },
+      "documents": []
+    },
+    {
+      "id": "5786",
+      "label": "תשפ״ו (2025–2026)",
+      "shortLabel": "תשפ״ו",
+      "folderUrl": "https://drive.google.com/drive/folders/1IOxEzeJkGyGtX6thRMTDTCs6rCNYBtG8",
+      "folders": {
+        "protocols":  "https://drive.google.com/drive/folders/1XOdfiB4nWcWZZprkCzHVfSqs06dpGqbG",
+        "procedures": "https://drive.google.com/drive/folders/1zIV_lyVfAW7iTDzAHF-1pXfOztrIhlCA",
+        "circulars":  "https://drive.google.com/drive/folders/1cgrwHgMlN-DYxDWIep5pUFMEjz3OFDgy"
+      },
+      "documents": []
+    }
+  ],
+
+  "_documentSchema": {
+    "_note": "כל מסמך בתוך documents של שנה נכתב לפי המבנה שב-_example. רק title, category ו-url הם חובה. category חייב להיות אחד מ: protocols, procedures, circulars. date בפורמט YYYY-MM-DD (לא חובה). notes לא חובה.",
+    "_example": {
+      "title": "שם המסמך כפי שיוצג באתר",
+      "category": "protocols",
+      "date": "2026-10-15",
+      "url": "https://drive.google.com/file/d/FILE_ID/view",
+      "notes": "הערה קצרה (לא חובה)"
+    }
+  }
+}

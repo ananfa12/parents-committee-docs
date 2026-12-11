@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ארכיון התיעוד של ועד ההורים היישובי – דאלית אל-כרמל: פרוטוקולים, נהלים וחוזרי מנכ״ל לפי שנת לימודים.">
+  <meta name="theme-color" content="#12324f">
+  <title>ועד ההורים היישובי – דאלית אל-כרמל | ארכיון התיעוד</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&family=Assistant:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+</head>
+<body>
+  <a class="skip-link" href="#main">דילוג לתוכן</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">📚</span>
+        <div>
+          <h1 id="site-title">ועד ההורים היישובי – דאלית אל-כרמל</h1>
+          <p class="tagline" id="site-tagline">ארכיון התיעוד: פרוטוקולים, נהלים וחוזרי מנכ״ל</p>
+        </div>
+      </div>
+      <a class="btn btn-light" id="drive-root-link" href="#" target="_blank" rel="noopener" hidden>
+        <span aria-hidden="true">📁</span> ארכיון הדרייב
+      </a>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <noscript>
+      <p class="notice">כדי להשתמש בחיפוש ובסינון יש להפעיל JavaScript. ניתן לגשת ישירות לקבצים דרך <a id="noscript-drive" href="https://drive.google.com/drive/folders/1W94Y7Sni_J_sBt-cxapOihi7MLBjgL-B" target="_blank" rel="noopener">תיקיית הארכיון ב-Google Drive</a>.</p>
+    </noscript>
+
+    <section class="controls" aria-label="סינון וחיפוש">
+      <div class="control-group">
+        <span class="control-label" id="years-label">שנת לימודים</span>
+        <div class="tabs" id="year-tabs" role="tablist" aria-labelledby="years-label"></div>
+      </div>
+
+      <div class="control-group">
+        <span class="control-label" id="cats-label">קטגוריה</span>
+        <div class="chips" id="category-chips" role="group" aria-labelledby="cats-label"></div>
+      </div>
+
+      <div class="control-group search-group">
+        <label class="control-label" for="search">חיפוש</label>
+        <div class="search-wrap">
+          <span class="search-icon" aria-hidden="true">🔎</span>
+          <input type="search" id="search" placeholder="חיפוש לפי כותרת, קטגוריה, שנה או הערות…" autocomplete="off" enterkeyhint="search">
+          <button type="button" class="search-clear" id="search-clear" aria-label="ניקוי החיפוש" hidden>×</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="folders-title">
+      <div class="section-head">
+        <h2 id="folders-title">תיקיות ב-Google Drive</h2>
+        <p class="section-sub" id="folders-sub">גישה ישירה לכל הקבצים, גם אם עדיין לא מופיעים ברשימה למטה.</p>
+      </div>
+      <div class="folder-grid" id="folder-cards"></div>
+    </section>
+
+    <section class="section" aria-labelledby="docs-title">
+      <div class="section-head">
+        <h2 id="docs-title">מסמכים</h2>
+        <p class="section-sub" id="results-count" aria-live="polite"></p>
+      </div>
+      <div id="documents"></div>
+    </section>
+
+    <div id="load-error" class="notice notice-error" hidden>
+      לא ניתן לטעון את רשימת המסמכים (data.json). אם פתחת את הקובץ ישירות מהמחשב, יש להריץ שרת מקומי או לפתוח את האתר דרך GitHub Pages.
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-name" id="footer-name">ועד ההורים היישובי – דאלית אל-כרמל</p>
+      <p class="footer-links"><a id="footer-drive-link" href="#" target="_blank" rel="noopener">לארכיון הראשי ב-Google Drive</a></p>
+      <p class="footer-note" id="footer-note"></p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
