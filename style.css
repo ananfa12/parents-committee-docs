@@ -228,12 +228,13 @@ main { flex: 1; padding-block: 1.25rem 2.5rem; }
   flex: 1 1 0; text-align: center;
   display: inline-flex; align-items: center; justify-content: center; gap: .4rem;
   padding: .55rem .9rem; border-radius: 10px;
-  color: #e6eef5; text-decoration: none; font-weight: 600;
-  border: 1px solid transparent;
+  color: #fff; text-decoration: none; font-weight: 700;
+  background: rgba(255, 255, 255, .08);
+  border: 1px solid rgba(255, 255, 255, .55);
   transition: background .15s ease, color .15s ease;
 }
-.nav-link:hover { background: rgba(255, 255, 255, .12); color: #fff; }
-.nav-link[aria-current="page"] { background: #fff; color: var(--navy); font-weight: 800; box-shadow: 0 2px 8px rgba(0, 0, 0, .18); }
+.nav-link:hover { background: rgba(255, 255, 255, .2); color: #fff; border-color: #fff; }
+.nav-link[aria-current="page"] { background: #fff; color: var(--navy); font-weight: 800; border-color: #fff; box-shadow: 0 2px 10px rgba(0, 0, 0, .25); }
 .nav-link:focus-visible { outline-color: #f3c27a; }
 @media (min-width: 640px) {
   .nav-inner { justify-content: flex-start; }
