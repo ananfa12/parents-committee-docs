@@ -36,7 +36,15 @@
         "procedures": "https://drive.google.com/drive/folders/1TVEWlpKtbnwX2tMHTSnwACw6hOBEpS_H",
         "circulars": "https://drive.google.com/drive/folders/1gdKlQXA5YFB9_NE5n4tctLna2dUmEcgy"
       },
-      "documents": []
+      "documents": [
+        {
+          "title": "הודעת מנכ״ל 0368 – לוח החופשות והחגים לשנת הלימודים תשפ״ז בגני הילדים ובבתי הספר הדרוזיים בחינוך היסודי ובחטיבות הביניים במוסדות החינוך הרשמיים",
+          "category": "circulars",
+          "date": "2026-03-30",
+          "url": "https://drive.google.com/file/d/15DgrXdDOAfaTBkESALWpIJtv3oUYY-dL/view",
+          "notes": "קובע את מתכונת שנת הלימודים תשפ״ז בגני הילדים: פתיחה ב-1.9.2026 וסיום ב-30.6.2027, לפחות 185 ימי לימוד (221 במוסדות עם שישה ימי לימוד בשבוע), חופשת החורף (23.12.2026–9.1.2027), חופשת האביב והחגים הדרוזיים. מקור רשמי: משרד החינוך, https://apps.education.gov.il/mankal/Hodaa.aspx?siduri=367"
+        }
+      ]
     }
   ],
   "_documentSchema": {
